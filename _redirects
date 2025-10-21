@@ -1,0 +1,3 @@
+http://*      https://:splat      301!
+https://www.entanglixlabs.in/*    https://entanglixlabs.in/:splat    301!
+https://entanglixlabs.netlify.app/*  https://entanglixlabs.in/:splat 301!
